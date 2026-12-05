@@ -1,5 +1,6 @@
 import React from 'react';
 import { BrowserRouter } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { ThemeProvider } from './context/ThemeContext';
 import { AuthProvider } from './context/AuthContext';
 import { ToastProvider } from './context/ToastContext';
@@ -18,6 +19,7 @@ function App() {
           </ToastProvider>
         </AuthProvider>
       </ThemeProvider>
+      <Analytics />
     </ErrorBoundary>
   );
 }
